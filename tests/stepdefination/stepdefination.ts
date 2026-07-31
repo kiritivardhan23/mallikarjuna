@@ -20,6 +20,7 @@ Given('navigate the application', async() => {
 When('enter the Username', async() => {
     await page.locator("xpath=//input[@name ='txtUserName']").fill("vardhan");
     console.log("dsu");
+    console.log("laptop");
 
 });
 
