@@ -23,17 +23,20 @@ When('enter the Username {string}', async (Username:string)=> {
 
 When('enter the Password {string}', async (Password:string)=> {
   await page.locator ("xpath=//input[@name='txtPassword']").fill(Password);
+  console.log ("enter the password");
 });
 
 When('user click the Login button', async ()=> {
     
     await page.locator("xpath=//input[@name='Submit']").click();
+    console.log ("login successfully");
 
 });
 
 Then('verify the welcome page', async ()=> {
     let welcometext: string | null=  await page.locator("xpath=//li[text()='Welcome vardhan']").textContent(); 
     expect(welcometext).toBe("Welcome vardhan");
+    console.log ("verified welocome successfully");
 
   
 });
