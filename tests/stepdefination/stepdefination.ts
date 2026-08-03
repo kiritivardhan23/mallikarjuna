@@ -17,6 +17,7 @@ Given('navigate the application', async ()=> {
 When('enter the Username {string}', async (Username:string)=> {
 
     await page.locator ("xpath=//input[@name='txtUserName']").fill(Username);
+    console.log ("enter the usernamer");
   
 });
 
